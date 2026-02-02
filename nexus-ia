@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>NEXUS IA • Assistente Pessoal</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter;background:radial-gradient(circle at top,#0f172a,#020617);color:#e5e7eb}
+header{padding:20px;text-align:center;font-family:Orbitron;font-size:26px;letter-spacing:2px;color:#38bdf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:20px}
+.card{background:rgba(15,23,42,0.8);border-radius:16px;padding:20px;box-shadow:0 0 20px rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.2)}
+.card h3{margin:0 0 10px 0;color:#38bdf8;font-family:Orbitron;font-size:16px}
+.metric{font-size:28px;font-weight:600}
+.btn{display:inline-block;margin-top:10px;padding:10px 16px;border-radius:10px;background:#0ea5e9;color:#020617;text-decoration:none;font-weight:600;transition:0.3s}
+.btn:hover{background:#38bdf8}
+.footer{text-align:center;padding:15px;color:#64748b;font-size:12px}
+</style>
+</head>
+<body>
+<header>NEXUS IA • ASSISTENTE PESSOAL</header>
+
+<section class="grid">
+  <div class="card">
+    <h3>Score de Disciplina</h3>
+    <div class="metric">92%</div>
+  </div>
+  <div class="card">
+    <h3>Score de Foco</h3>
+    <div class="metric">88%</div>
+  </div>
+  <div class="card">
+    <h3>Score de Execução</h3>
+    <div class="metric">85%</div>
+  </div>
+  <div class="card">
+    <h3>Progresso Geral</h3>
+    <div class="metric">76%</div>
+  </div>
+</section>
+
+<section class="grid">
+  <div class="card">
+    <h3>Missão do Dia</h3>
+    <p>Estudo + Execução de Metas + Evolução Física</p>
+    <a class="btn" href="#">Iniciar Missão</a>
+  </div>
+  <div class="card">
+    <h3>Rotina</h3>
+    <p>Gerenciamento diário de tarefas</p>
+    <a class="btn" href="#">Acessar</a>
+  </div>
+  <div class="card">
+    <h3>Metas</h3>
+    <p>Central de objetivos</p>
+    <a class="btn" href="#">Acessar</a>
+  </div>
+  <div class="card">
+    <h3>Missões</h3>
+    <p>Sistema de gamificação</p>
+    <a class="btn" href="#">Acessar</a>
+  </div>
+</section>
+
+<div class="footer">NEXUS IA SYSTEM • Painel pessoal de evolução</div>
+</body>
+</html>
